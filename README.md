@@ -23,7 +23,7 @@ The program adds a **total** column (price × quantity) for the money made on ea
 - **Total money made:** 23,500 FCFA from 8 sales (average sale: 2,938 FCFA)
 - **Eru made the most money:** 12,000 FCFA, which is 51.1% of all sales
 - **Thursday was the best day:** 6,800 FCFA. Sales dipped on Tuesday, then grew every day after.
-- **Koki sold the most pieces (11)**, but because it is cheap (500 FCFA) it made less than half of what eru made.
+- - **Eru also sold the most pieces (12).** Koki was close behind with 11 pieces, but because it is cheap (500 FCFA) it made less than half of what eru made.
 
 ## Charts
 
